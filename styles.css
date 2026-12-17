@@ -547,12 +547,31 @@ html.dark .theme-toggle .icon-moon {
 }
 
 .vf-portrait {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   border-radius: var(--radius-md);
   object-fit: cover;
   object-position: center 22%;
   filter: contrast(1.04) saturate(0.95);
+  transition: opacity 280ms ease;
+}
+
+.vf-portrait-dark {
+  opacity: 0;
+}
+
+.vf-portrait-light {
+  opacity: 1;
+}
+
+html.dark .vf-portrait-dark {
+  opacity: 1;
+}
+
+html.dark .vf-portrait-light {
+  opacity: 0;
 }
 
 .vf-tint {
@@ -564,7 +583,13 @@ html.dark .theme-toggle .icon-moon {
     oklch(15.5% 0.012 160 / 0.36) 0%,
     transparent 45%
   );
+  opacity: 0;
+  transition: opacity 280ms ease;
   pointer-events: none;
+}
+
+html.dark .vf-tint {
+  opacity: 1;
 }
 
 /* Quick Metadata Strip */
