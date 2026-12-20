@@ -15,7 +15,7 @@
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=2" />
 
   <script>
     // Apply saved or default dark theme before first paint to prevent flash
@@ -57,8 +57,8 @@
       <nav class="pill-nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </nav>
 
@@ -306,12 +306,85 @@
       </div>
     </section>
 
-    <!-- 03 — Skills in Progress -->
+    <!-- 03 — Projects -->
+    <section id="projects" class="section-block section-divider">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">— 03 — PROJECTS</p>
+            <h2 class="section-title">What I’m building.</h2>
+          </div>
+          <p class="section-intro">
+            Hands-on cybersecurity and software engineering projects focused on practical defense.
+          </p>
+        </div>
+
+        <article class="surface-card project-card reveal" style="--reveal-delay: 80ms;">
+          <div class="project-top">
+            <div class="skill-head">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+                  <path d="m9 12 2 2 4-4"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="card-kicker">CYBERSECURITY PLATFORM · FEATURED</p>
+                <h3 class="card-title project-title">SafeClick — Phishing &amp; Malicious URL Detection</h3>
+              </div>
+            </div>
+            <span class="mono-tag">PROJECT 01</span>
+          </div>
+
+          <p class="body-muted project-desc">
+            A privacy-first cybersecurity platform combining a Chrome extension (Manifest V3), a Python + FastAPI risk engine, a React + TypeScript dashboard, and an interactive Risk Radar web scanner to help users spot fake login pages, deceptive redirects, and brand impersonation before clicking.
+          </p>
+
+          <ul class="project-highlights">
+            <li>5-tier risk verdict scale (0–100) across URL checks, phishing email inspection, and social impersonation analysis</li>
+            <li>Privacy-first security defaults: zero SSRF, zero password/cookie collection, and HMAC-hashed reporter identifiers</li>
+            <li>Includes an interactive 10-question “Spot the Fake” phishing quiz and automated pytest + JS CI checks</li>
+          </ul>
+
+          <div class="tag-row">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">FastAPI</span>
+            <span class="skill-pill">Chrome Manifest V3</span>
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">GitHub Pages</span>
+          </div>
+
+          <div class="project-actions">
+            <a
+              href="https://athiganeshm.github.io/SafeClick/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-sm"
+            >
+              <span>Live Risk Radar</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://github.com/AthiganeshM/SafeClick"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline btn-sm"
+            >
+              <span>GitHub Repository</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 — Skills in Progress -->
     <section id="skills" class="section-block section-divider">
       <div class="container">
         <div class="section-header reveal">
           <div>
-            <p class="eyebrow">— 03 — SKILLS IN PROGRESS</p>
+            <p class="eyebrow">— 04 — SKILLS IN PROGRESS</p>
             <h2 class="section-title">What I’m building on.</h2>
           </div>
           <p class="section-intro">
@@ -403,79 +476,6 @@
             </div>
           </article>
         </div>
-      </div>
-    </section>
-
-    <!-- 04 — Projects -->
-    <section id="projects" class="section-block section-divider">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <p class="eyebrow">— 04 — PROJECTS</p>
-            <h2 class="section-title">What I’m building.</h2>
-          </div>
-          <p class="section-intro">
-            Hands-on cybersecurity and software engineering projects focused on practical defense.
-          </p>
-        </div>
-
-        <article class="surface-card project-card reveal" style="--reveal-delay: 80ms;">
-          <div class="project-top">
-            <div class="skill-head">
-              <div class="icon-badge" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
-                  <path d="m9 12 2 2 4-4"></path>
-                </svg>
-              </div>
-              <div>
-                <p class="card-kicker">CYBERSECURITY PLATFORM · FEATURED</p>
-                <h3 class="card-title project-title">SafeClick — Phishing &amp; Malicious URL Detection</h3>
-              </div>
-            </div>
-            <span class="mono-tag">PROJECT 01</span>
-          </div>
-
-          <p class="body-muted project-desc">
-            A privacy-first cybersecurity platform combining a Chrome extension (Manifest V3), a Python + FastAPI risk engine, a React + TypeScript dashboard, and an interactive Risk Radar web scanner to help users spot fake login pages, deceptive redirects, and brand impersonation before clicking.
-          </p>
-
-          <ul class="project-highlights">
-            <li>5-tier risk verdict scale (0–100) across URL checks, phishing email inspection, and social impersonation analysis</li>
-            <li>Privacy-first security defaults: zero SSRF, zero password/cookie collection, and HMAC-hashed reporter identifiers</li>
-            <li>Includes an interactive 10-question “Spot the Fake” phishing quiz and automated pytest + JS CI checks</li>
-          </ul>
-
-          <div class="tag-row">
-            <span class="skill-pill">Python</span>
-            <span class="skill-pill">FastAPI</span>
-            <span class="skill-pill">Chrome Manifest V3</span>
-            <span class="skill-pill">React</span>
-            <span class="skill-pill">TypeScript</span>
-            <span class="skill-pill">GitHub Pages</span>
-          </div>
-
-          <div class="project-actions">
-            <a
-              href="https://athiganeshm.github.io/SafeClick/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-primary btn-sm"
-            >
-              <span>Live Risk Radar</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-            <a
-              href="https://github.com/AthiganeshM/SafeClick"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-outline btn-sm"
-            >
-              <span>GitHub Repository</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </article>
       </div>
     </section>
 
@@ -571,6 +571,6 @@
     </div>
   </footer>
 
-  <script src="./script.js"></script>
+  <script src="./script.js?v=2"></script>
 </body>
 </html>
