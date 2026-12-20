@@ -923,7 +923,60 @@ html.dark .vf-tint {
   color: var(--foreground);
 }
 
-/* 04 — Contact CTA Banner */
+/* 04 — Projects */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.project-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.project-top .skill-head {
+  margin-bottom: 0;
+}
+
+.project-title {
+  margin-bottom: 0;
+}
+
+.project-desc {
+  max-width: 78ch;
+}
+
+.project-highlights {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--muted-foreground);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.project-highlights li::marker {
+  color: var(--primary);
+}
+
+.project-card .tag-row {
+  margin-top: 4px;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+/* 05 — Contact CTA Banner */
 .cta-banner {
   position: relative;
   overflow: hidden;
